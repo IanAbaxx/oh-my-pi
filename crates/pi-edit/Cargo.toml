@@ -23,5 +23,8 @@ xutf.workspace = true
 xxhash-rust.workspace = true
 
 [dev-dependencies]
+# CLET-81 (CLETUS testing program): test-only property engine, hard-pinned in
+# the workspace table (see the root Cargo.toml note for the policy check).
+hegeltest.workspace = true
 tempfile = "3"
 tokio.workspace = true
