@@ -461,5 +461,16 @@ tree-sitter-yaml = "0.7"
 tree-sitter-zig = "1.1"
 
 # ──────────────────────────────────────────────────────────────────────────────
+# Property Testing (test-only)
+# ──────────────────────────────────────────────────────────────────────────────
+# CLET-81 (CLETUS testing program): the hegel-rust property engine, test-only
+# dev-dependency. Hard pin per the dependency version policy: 0.51.0 was
+# published 2026-10-29 (clears the one-month floor as of 2026-12-02; 0.52.0
+# of 2026-11-03 does not). Maintainers: DRMacIver (the Hypothesis author,
+# which the engine is built on) and Liam-DeVoe. Its native engine is
+# hegeltest-c =0.49.0, hard-pinned by hegeltest itself (published 2026-10-28).
+hegeltest = { version = "=0.51.0" }
+
+# ──────────────────────────────────────────────────────────────────────────────
 # Unsorted (added by `cargo add` - move into a section above)
 # ──────────────────────────────────────────────────────────────────────────────
